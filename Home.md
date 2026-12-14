@@ -43,19 +43,19 @@ sudo pacman -S nasm gcc lib32-gcc-libs grub xorriso qemu
 ```powershell
 wsl --install -d Ubuntu
 ```
-##### then follow the Linux instructions above
+Then follow the Linux instructions [above](#setup-on-linux)
 
 #### Option B: Native (MSYS2)
-##### Install MSYS2 from https://www.msys2.org/
-##### In MINGW32 shell:
+1. Install MSYS2 from https://www.msys2.org/
+2. In MINGW32 shell:
 ```bash
 pacman -S mingw-w64-i686-gcc mingw-w64-i686-binutils nasm xorriso grub
 ```
-##### Install QEMU:
+3. Install QEMU:
 ```bash
 winget install qemu.qemu
 ```
-##### Build & run:
+4. Build & run:
 ```bash
 ./build.sh && ./run.sh
 ```
