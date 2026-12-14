@@ -13,7 +13,7 @@ desktop environment, kernel, and APIs, ect, ect.
 - [Desktop Environment](Desktop-Environment)
 - [Kernel](Kernel)
 
-## Getting Started With AnderOS:
+# Getting Started With AnderOS:
 
 ## Build and run (Using GRUB and QEMU):
 
