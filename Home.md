@@ -7,8 +7,8 @@ desktop environment, kernel, and APIs, ect, ect.
 ## Documentation
 
 - [Getting Started](Getting-Started)
-- [(AndGDI)]
-- [(AnderX)]
-- [(Themes)]
-- [(Desktop-Environment)]
-- [(Kernel)]
+- [AndGDI](AndGDI)
+- [AnderX](AnderX)
+- [Themes](Themes)
+- [Desktop Environment](Desktop-Environment)
+- [Kernel](Kernel)
