@@ -24,6 +24,7 @@ cd anderos
 ```
 ### Setup on Linux:
 
+1. Install QEMU, GRUB, and NASM:
 ```bash
 # Debian/Ubuntu
 sudo apt install nasm gcc-multilib grub-pc-bin xorriso qemu-system-i386   
@@ -32,7 +33,7 @@ sudo dnf install nasm gcc glibc-devel.i686 libgcc.i686 grub2-tools xorriso qemu-
 # Arch
 sudo pacman -S nasm gcc lib32-gcc-libs grub xorriso qemu   
 ```
-##### Build and Run:
+2. Build and Run:
 ```bash
 ./build.sh && ./run.sh
 ```
