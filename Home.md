@@ -1,2 +1,1 @@
-
-`myFunction`
+# Welcome to the AnderOS wiki!
